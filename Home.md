@@ -1,1 +1,2 @@
-Welcome to the kotlin-web-site-kor wiki!
+## Kotlin 프로그래밍 언어 웹사이트 한국어 번역 저장소
+---
